@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestro Amor ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'fira code',monospace;
+background:linear-gradient(135deg,#667eea,#764ba2);
+min-height:100vh;
+}
+
+/* Sección principal */
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+/* Animación entrada */
+.container{
+background:white;
+border-radius:20px;
+padding:40px;
+max-width:600px;
+width:90%;
+box-shadow:0 10px 40px rgba(0,0,0,0.3);
+text-align:center;
+animation:fadeInScale 1.5s ease forwards;
+opacity:0;
+transform:scale(0.8);
+}
+
+@keyframes fadeInScale{
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+h1{
+color:#e91e63;
+margin-bottom:25px;
+}
+
+.gallery{
+display:none;
+margin-top:20px;
+}
+
+.photos{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+margin-top:15px;
+}
+
+.photos img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.counter{
+margin:20px 0;
+}
+
+.counter p{
+font-size:28px;
+color:#e91e63;
+font-weight:bold;
+}
+
+button{
+background:#e91e63;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:25px;
+cursor:pointer;
+margin:10px;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#c2185b;
+}
+
+.message{
+display:none;
+margin-top:15px;
+color:#e91e63;
+font-size:18px;
+}
+
+/* Scroll Down */
+.scroll-down{
+position:absolute;
+bottom:20px;
+left:50%;
+transform:translateX(-50%);
+font-size:30px;
+color:white;
+cursor:pointer;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%,20%,50%,80%,100%{
+transform:translate(-50%,0);
+}
+40%{
+transform:translate(-50%,-10px);
+}
+60%{
+transform:translate(-50%,-5px);
+}
+}
+
+/* Segunda sección */
+.second-section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:40px;
+color:white;
+font-size:22px;
+}
+
+/* Corazones */
+.heart{
+position:fixed;
+width:20px;
+height:20px;
+background:red;
+transform:rotate(45deg);
+animation:float 8s linear infinite;
+}
+
+.heart::before,
+.heart::after{
+content:"";
+position:absolute;
+width:20px;
+height:20px;
+background:red;
+border-radius:50%;
+}
+
+.heart::before{
+top:-10px;
+left:0;
+}
+
+.heart::after{
+left:-10px;
+top:0;
+}
+
+@keyframes float{
+0%{
+bottom:-10px;
+opacity:1;
+}
+100%{
+bottom:100vh;
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+
+<div class="container">
+
+<h1>Bienvenida al lugar más especial del mundo… nuestro amor ❤️</h1>
+
+<div class="counter">
+<h2>11 de mayo del 2016</h2>
+<h2>Este dia comenzó nuestro amor 💕</h2>
+<h2>Días Juntos</h2>
+<p id="days">0</p>
+</div>
+
+<button onclick="showSurprise()">Haz click si me amas 💕</button>
+<button onclick="playMusic()">🎵 Activar nuestra canción</button>
+
+<div id="message" class="message">Mi princesa hermosa, mi reina, mi amor… 💖<br>
+
+Quiero que leas esto con calma, que lo sientas despacio, 
+como cuando el corazón late fuerte pero bonito, 
+porque cada palabra que voy a escribir nace desde lo más profundo de mí.<br>
+
+Quiero que entiendas que nadie en este mundo ha amado tanto como yo te amo a ti. 
+Y no lo digo por exagerar, lo digo porque lo siento en cada pensamiento, en cada plan, 
+en cada sueño que construyo y en cada meta que me propongo. Mi amor por ti no es algo pasajero, 
+no es una emoción que viene y va… es una decisión diaria, firme, fuerte y eterna.<br>
+
+Mi princesa, desde que llegaste a mi vida todo tiene más sentido. 
+Los días tienen más luz, las noches tienen más paz y los problemas se sienten más pequeños cuando recuerdo que te tengo a mi lado.
+ Eres mi fuerza cuando me siento débil, eres mi calma cuando mi mente se llena de ruido, 
+ eres mi motivación cuando el camino se pone difícil.<br>
+
+Hermosa, quiero que nunca dudes de lo que siento por ti. 
+No importa la distancia, no importan las dificultades, no importan los retos que la vida quiera ponernos. 
+Yo te elijo hoy, mañana y siempre. Te elijo en los días buenos y en los días difíciles. 
+Te elijo cuando sonreímos sin parar y también cuando tengamos que apoyarnos en silencio.<br>
+
+Mi reina, sueño con todo lo que vamos a construir juntos. Ahora como novios, 
+aprendiendo, creciendo, esforzándonos, apoyándonos en cada paso… y luego como esposos, 
+formando un hogar lleno de respeto, amor, comprensión y sueños cumplidos. Yo no quiero un amor a medias, 
+no quiero algo temporal. Yo quiero un para siempre contigo.<br>
+
+Quiero que caminemos de la mano hacia cada meta. Que cuando uno se canse, el otro lo levante. 
+Que cuando uno dude, el otro recuerde todo lo que somos capaces de lograr. Que nuestras metas no sean solo individuales, 
+sino compartidas. Que cada logro tenga tu sonrisa y mi orgullo mezclados en el mismo abrazo.<br>
+
+Mi amor, yo quiero esforzarme todos los días por ser el hombre que mereces. Quiero crecer, trabajar, 
+luchar y superarme no solo por mí, sino por nosotros. Porque nuestro futuro no es una fantasía, 
+es un proyecto real que quiero construir contigo paso a paso, con paciencia, con disciplina y con un amor que no se rinde.<br>
+
+Y hasta ese día… hasta el día en que miremos atrás y veamos todo lo que superamos juntos, 
+quiero seguir amándote con la misma intensidad del primer instante, 
+pero con la madurez y la fuerza que solo el tiempo construye. Hasta ese día en que nuestros sueños se materialicen, 
+seguiré diciéndote cuánto te amo. Hasta ese día en que seamos esposos y podamos decir “lo logramos”, 
+seguiré cuidando de tu corazón como el tesoro más grande que tengo.<br>
+
+Mi princesa hermosa, quiero que nunca olvides lo valiosa que eres. 
+Que nunca permitas que nadie apague tu luz. Eres fuerte, inteligente, capaz, maravillosa. 
+Tienes un corazón inmenso y una esencia que ilumina todo lo que toca. 
+Y yo estoy aquí para recordártelo cada vez que lo necesites.<br>
+
+Si alguna vez el mundo se pone difícil, recuerda que tienes en mí un compañero, 
+un apoyo incondicional, un amor infinito. No estás sola, nunca lo estarás. 
+Somos un equipo. Somos un proyecto. Somos un sueño que camina hacia un destino juntos.<br>
+
+Mi reina, mi amor… yo no quiero un capítulo contigo, quiero toda la historia. 
+Quiero que el tiempo pase y que sigamos eligiéndonos. Quiero que el futuro nos encuentre abrazados, 
+orgullosos de no habernos rendido nunca.<br>
+
+Te amo más allá de las palabras, más allá del tiempo, más allá de cualquier medida que exista. 
+Te amo con un amor que construye, que lucha, que espera, que confía y que permanece.<br>
+
+Y mientras exista un mañana, yo voy a querer vivirlo contigo. Siempre contigo. <br>
+Y hasta ese dia cuando mi pulso se quiera apagar yo me voy a quedar💕</div>
+
+<div id="gallery" class="gallery">
+<h2>Nuestros Momentos</h2>
+<div class="photos">
+<img src="imagen1.jpeg">
+<img src="imagen2.jpeg">
+<img src="imagen3.jpeg">
+<img src="imagen4.jpeg">
+<img src="imagen5.jpeg">
+<img src="imagen6.jpeg">
+</div>
+</div>
+
+</div>
+<div class="scroll-down" onclick="scrollToSection()">↓</div>
+
+</div>
+
+<!-- Música Piano -->
+<audio id="music" src="Hasta_Ese_Dia.mp3"></audio>
+
+<script>
+
+const startDate = new Date('2016-05-11');
+
+function calculateDays(){
+const today = new Date();
+const diff = today - startDate;
+const days = Math.floor(diff/(1000*60*60*24));
+document.getElementById("days").textContent = days;
+}
+
+function showSurprise(){
+document.getElementById("message").style.display="block";
+document.getElementById("gallery").style.display="block";
+}
+
+function playMusic(){
+    const music = document.getElementById("music");
+    music.play();
+}
+
+
+
+calculateDays();
+
+/* Corazones dinámicos */
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove();},8000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
